@@ -10,4 +10,4 @@
 
 ### Courses
 
-- 
+- https://github.com/yandexdataschool/Practical_RL Practical RL from YSDA
